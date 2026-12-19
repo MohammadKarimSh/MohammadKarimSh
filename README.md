@@ -17,8 +17,8 @@
 <h2 align="center">Junior Laravel Backend Developer</h2>
 
 <p align="center">
-  I build backend applications with PHP and Laravel, focusing on RESTful API development,
-  database design, secure authentication, and reliable business workflows.
+  I build backend applications with PHP and Laravel, focusing on clean architecture,
+  RESTful APIs, database design, secure authentication, and reliable business workflows.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Google Cloud Firestore" />
+  <img src="https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=googlecloud&logoColor=black" alt="Google Cloud Firestore" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -48,22 +48,34 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### Backend & Engineering
+### Backend & Engineering Skills
 
 - **Backend Development:** Laravel, RESTful APIs, MVC, OOP, Dependency Injection
 - **Architecture:** Service Layer, Strategy Pattern, Actions Pattern, Events & Listeners, API Resources
 - **Databases:** MySQL, database design and normalization, polymorphic relationships, Google Cloud Firestore
-- **Security:** Laravel Sanctum, Google OAuth 2.0, OTP authentication, RBAC, Policies, Middleware
-- **Processing:** Redis, Queues, Jobs, Scheduled Commands, database transactions, row-level locking
+- **Security:** Laravel Sanctum, Google OAuth 2.0, OTP authentication, Spatie RBAC, Policies, Middleware
+- **Background Processing:** Redis, Queues, Jobs, Scheduled Commands, database transactions, row-level locking
 - **Integrations:** Firebase Cloud Messaging, UltraMsg, Google OAuth, Firestore
+
+---
+
+## 💼 Experience
+
+**Backend Software Developer** · Engineering Team Collaborations  
+Damascus, Syria · Sep 2025 – Present
+
+- Develop RESTful APIs and backend services using Laravel, following MVC architecture and clean-code practices.
+- Design and maintain normalized MySQL database schemas for reliable data handling.
+- Collaborate with frontend and mobile developers in a six-person cross-functional team to integrate APIs.
+- Use Git and GitHub for version control and collaborative development workflows.
 
 ---
 
 ## 🚀 Featured Project
 
-### [Aura Events — Event Management System](https://github.com/ZuhairMahjoub/aura-events)
+### Aura Events — Event Management System
 
-A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. My contributions focused on the backend, including API development, database architecture, authentication, and booking workflows.
+A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. My contributions focused on the core backend, including API development, database architecture, authentication, and booking workflows.
 
 #### Project Scale
 
@@ -74,12 +86,12 @@ A Laravel-based event management platform developed as part of a six-person cros
 #### Key Engineering Highlights
 
 - **Backend Architecture:** Organized business logic using Service Layer, Actions, Dependency Injection, API Resources, and Events & Listeners.
-- **Database Design & Booking Reliability:** Designed relational data structures and implemented transaction-based booking with `lockForUpdate` to prevent conflicting reservations.
-- **Authentication & Authorization:** Implemented Laravel Sanctum, Google OAuth, Spatie Role-Based Access Control (RBAC), Policies, and custom Middleware.
+- **Database Design & Booking Reliability:** Implemented transaction-based seat booking with `lockForUpdate` to prevent conflicting reservations.
+- **Authentication & Authorization:** Implemented Laravel Sanctum, Google OAuth, Spatie Roles & Permissions (RBAC), Policies, and custom Middleware.
 - **Asynchronous Processing:** Built background workflows using Redis, Queues, Jobs, Events & Listeners, and Scheduled Commands.
 - **Third-Party Integrations:** Integrated Firebase Cloud Messaging, Google Cloud Firestore, and UltraMsg for WhatsApp OTP verification.
 
-**Tech Stack:** PHP · Laravel · MySQL · Redis · Sanctum · Firebase · Firestore · UltraMsg
+**Tech Stack:** PHP · Laravel · MySQL · Redis · Sanctum · Spatie Permission · Firebase · Firestore · UltraMsg
 
 <p align="left">
   <a href="https://github.com/ZuhairMahjoub/aura-events">
