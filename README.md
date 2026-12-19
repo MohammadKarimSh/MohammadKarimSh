@@ -1,9 +1,9 @@
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/MohammadKarimSh/MohammadKarimSh/main/assets/profile-banner.svg"
-    alt="Mohammad Karim Shashit — Junior Laravel Backend Developer"
-    width="100%"
-  />
+<img
+  src="https://raw.githubusercontent.com/MohammadKarimSh/MohammadKarimSh/main/assets/profile-banner.svg"
+  alt="Mohammad Karim Shashit"
+  width="100%"
+/>
 </p>
 
 <p align="center">
