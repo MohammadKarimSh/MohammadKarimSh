@@ -63,7 +63,7 @@ A Laravel-based event management platform developed as part of a six-person cros
 
 ## 🤝 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/mohammad-karim-shashit/)
+- [LinkedIn](https://sy.linkedin.com/in/mohammad-karim-shashit-aa8707368?utm_source=chatgpt.com)
 - [GitHub](https://github.com/MohammadKarimSh)
 
 ---
