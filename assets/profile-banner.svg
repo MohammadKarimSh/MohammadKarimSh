@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammad Karim Shashit — Junior Laravel Backend Developer</title>
+  <desc id="desc">A dark navy and violet developer banner with abstract code symbols and geometric mountain lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1b"/>
+      <stop offset=".58" stop-color="#11152b"/>
+      <stop offset="1" stop-color="#241746"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="83%" cy="20%" r="65%">
+      <stop offset="0" stop-color="#7652d8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#7652d8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#glow)"/>
+  <g opacity=".12" stroke="#a78bfa" stroke-width="1">
+    <path d="M0 54H1200M0 104H1200M0 154H1200M0 204H1200"/>
+    <path d="M100 0V260M200 0V260M300 0V260M400 0V260M500 0V260M600 0V260M700 0V260M800 0V260M900 0V260M1000 0V260M1100 0V260"/>
+  </g>
+  <g fill="none" stroke="#a78bfa" stroke-width="2" opacity=".22">
+    <path d="M650 221L778 110L850 174L927 88L1088 221"/>
+    <path d="M760 221L900 132L965 180L1033 127L1175 221"/>
+    <path d="M680 238H1180"/>
+  </g>
+  <circle cx="1040" cy="62" r="34" fill="#c4b5fd" opacity=".10"/>
+  <circle cx="1040" cy="62" r="23" fill="#c4b5fd" opacity=".16"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M78 91L43 120L78 149"/>
+    <path d="M130 91L165 120L130 149"/>
+    <path d="M111 84L96 156"/>
+  </g>
+  <text x="210" y="102" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="750" letter-spacing=".2">Mohammad Karim Shashit</text>
+  <text x="212" y="151" fill="#ddd6fe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">Junior Laravel Backend Developer</text>
+  <rect x="212" y="178" width="4" height="28" rx="2" fill="url(#accent)"/>
+  <text x="232" y="199" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="2.2">INFORMATICS ENGINEERING STUDENT</text>
+  <text x="1150" y="52" text-anchor="end" fill="#c4b5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3">BUILD  ·  LEARN  ·  IMPROVE</text>
+  <rect x="32" y="18" width="1136" height="224" rx="17" fill="none" stroke="#a78bfa" stroke-opacity=".25"/>
+</svg>

@@ -1,37 +1,55 @@
-# Hi, I'm Mohammad Karim Shashit 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
+</p>
 
-### Junior Laravel Backend Developer | Informatics Engineering Student
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-karim-shashit-aa8707368/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mohammadkarimshashit36@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/MohammadKarimSh">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-I build backend applications with PHP and Laravel, focusing on RESTful API development, database design, secure authentication, and reliable business workflows.
+<h2 align="center">Junior Laravel Backend Developer</h2>
 
-- 💼 Backend Software Developer at Engineering Team Collaborations
-- 🎓 B.Sc. in Informatics Engineering — Damascus University (Expected 2028)
-- 📍 Damascus, Syria
+<p align="center">
+  I build backend applications with PHP and Laravel, focusing on RESTful API development,
+  database design, secure authentication, and reliable business workflows.
+</p>
+
+<p align="center">
+  🎓 B.Sc. in Informatics Engineering at Damascus University · 📍 Damascus, Syria
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Tech Stack
 
-**Languages**  
-PHP · SQL · Java · C++
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-**Backend Development**  
-Laravel · RESTful APIs · MVC · OOP · Dependency Injection
+### Backend & Engineering
 
-**Architecture & Design**  
-Service Layer · Strategy Pattern · Actions Pattern · Events & Listeners · API Resources
-
-**Databases & Storage**  
-MySQL · Database Design & Normalization · Polymorphic Relationships · Google Cloud Firestore
-
-**Authentication & Security**  
-Laravel Sanctum · Google OAuth 2.0 · OTP Authentication · RBAC · Policies · Middleware
-
-**Background Processing**  
-Redis · Queues · Jobs · Scheduled Commands · Database Transactions · Row-Level Locking
-
-**Tools & Integrations**  
-Git · GitHub · Postman · Firebase Cloud Messaging · UltraMsg
+- **Backend Development:** Laravel, RESTful APIs, MVC, OOP, Dependency Injection
+- **Architecture:** Service Layer, Strategy Pattern, Actions Pattern, Events & Listeners, API Resources
+- **Databases:** MySQL, database design and normalization, polymorphic relationships, Google Cloud Firestore
+- **Security:** Laravel Sanctum, Google OAuth 2.0, OTP authentication, RBAC, Policies, Middleware
+- **Processing:** Redis, Queues, Jobs, Scheduled Commands, database transactions, row-level locking
+- **Integrations:** Firebase Cloud Messaging, UltraMsg, Google OAuth, Firestore
 
 ---
 
@@ -39,7 +57,7 @@ Git · GitHub · Postman · Firebase Cloud Messaging · UltraMsg
 
 ### Aura Events — Event Management System
 
-A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. I contributed to the core backend, including API development, database architecture, authentication, and booking workflows.
+A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. My contributions focused on the backend, including API development, database architecture, authentication, and booking workflows.
 
 #### Project Scale
 
@@ -57,15 +75,34 @@ A Laravel-based event management platform developed as part of a six-person cros
 
 **Tech Stack:** PHP · Laravel · MySQL · Redis · Sanctum · Firebase · Firestore · UltraMsg
 
-[View Aura Events on GitHub](https://github.com/ZuhairMahjoub/aura-events)
+<p align="left">
+  <a href="https://github.com/ZuhairMahjoub/aura-events">
+    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Aura Events project" />
+  </a>
+</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🎓 Education
 
-- [LinkedIn](https://sy.linkedin.com/in/mohammad-karim-shashit-aa8707368?utm_source=chatgpt.com)
-- [GitHub](https://github.com/MohammadKarimSh)
+**Bachelor of Science in Informatics Engineering**  
+Damascus University · Sep 2023 – Aug 2028 (Expected)
+
+## 🌍 Languages
+
+- Arabic: Native
+- English: B1+
 
 ---
 
-*Building, learning, and improving one project at a time.*
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-karim-shashit-aa8707368/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:mohammadkarimshashit36@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/MohammadKarimSh">GitHub</a>
+</p>
+
+<p align="center"><i>Building, learning, and improving one project at a time.</i></p>
