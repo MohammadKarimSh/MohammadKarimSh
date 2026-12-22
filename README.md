@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-v2.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
+  <img src="./assets/banner-v3.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -48,7 +48,12 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### Backend & Engineering Skills
+<p align="center">
+  <img src="./assets/skills.svg" alt="APIs, databases, security, background jobs" width="100%" />
+</p>
+
+<details>
+<summary>All backend skills</summary>
 
 - **Backend Development:** Laravel, RESTful APIs, MVC, OOP, Dependency Injection
 - **Architecture:** Service Layer, Strategy Pattern, Actions Pattern, Events & Listeners, API Resources
@@ -56,6 +61,16 @@
 - **Security:** Laravel Sanctum, Google OAuth 2.0, OTP authentication, Spatie RBAC, Policies, Middleware
 - **Background Processing:** Redis, Queues, Jobs, Scheduled Commands, database transactions, row-level locking
 - **Integrations:** Firebase Cloud Messaging, UltraMsg, Google OAuth, Firestore
+
+</details>
+
+---
+
+## 🐍 My Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MohammadKarimSh/MohammadKarimSh/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</p>
 
 ---
 
