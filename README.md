@@ -9,9 +9,6 @@
   <a href="mailto:mohammadkarimshashit36@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/MohammadKarimSh">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
 
 <h2 align="center">Junior Laravel Backend Developer</h2>
@@ -23,6 +20,36 @@
 
 <p align="center">
   🎓 Informatics Engineering student at Damascus University · 📍 Damascus, Syria
+</p>
+
+---
+
+## 🚀 Featured Project
+
+### Aura Events — Event Management System
+
+A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. My contributions focused on the core backend, including API development, database architecture, authentication, and booking workflows.
+
+**Scale (whole team project):** 137 API endpoints · 32 Eloquent models · 22 service classes
+
+<p align="center">
+  <img src="./assets/request-flow.svg" alt="Request flow: Sanctum, controller, service, MySQL" width="100%" />
+</p>
+
+#### Key Engineering Highlights
+
+- **Backend Architecture:** Organized business logic using Service Layer, Actions, Dependency Injection, API Resources, and Events & Listeners.
+- **Database Design & Booking Reliability:** Implemented transactional booking workflows with `lockForUpdate` to prevent conflicting reservations.
+- **Authentication & Authorization:** Implemented Laravel Sanctum, Google OAuth, Spatie Roles & Permissions (RBAC), Policies, and custom Middleware.
+- **Asynchronous Processing:** Built background workflows using Redis, Queues, Jobs, Events & Listeners, and Scheduled Commands.
+- **Third-Party Integrations:** Integrated Firebase Cloud Messaging, Google Cloud Firestore, and UltraMsg for WhatsApp OTP verification.
+
+**Tech Stack:** PHP · Laravel · MySQL · Redis · Sanctum · Spatie Permission · Firebase · Firestore · UltraMsg
+
+<p align="left">
+  <a href="https://github.com/ZuhairMahjoub/aura-events">
+    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Aura Events project" />
+  </a>
 </p>
 
 ---
@@ -48,10 +75,6 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-<p align="center">
-  <img src="./assets/skills.svg" alt="APIs, databases, security, background jobs" width="100%" />
-</p>
-
 <details>
 <summary>All backend skills</summary>
 
@@ -66,14 +89,6 @@
 
 ---
 
-## 🐍 My Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MohammadKarimSh/MohammadKarimSh/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
-</p>
-
----
-
 ## 💼 Experience
 
 **Backend Software Developer** · Engineering Team Collaborations  
@@ -83,46 +98,6 @@ Damascus, Syria · Sep 2025 – Present
 - Design and maintain normalized MySQL database schemas for reliable data handling.
 - Collaborate with frontend and mobile developers in a six-person cross-functional team to integrate APIs.
 - Use Git and GitHub for version control and collaborative development workflows.
-
----
-
-## 🚀 Featured Project
-
-### Aura Events — Event Management System
-
-A Laravel-based event management platform developed as part of a six-person cross-functional engineering team. My contributions focused on the core backend, including API development, database architecture, authentication, and booking workflows.
-
-#### Project Scale
-
-| API Endpoints | Controllers | Database Tables | Eloquent Models | Service Classes |
-|:---:|:---:|:---:|:---:|:---:|
-| **137** | **43** | **46** | **32** | **22** |
-
-<p align="center">
-  <img src="./assets/request-flow.svg" alt="Request flow: Sanctum, controller, service, MySQL" width="100%" />
-</p>
-
-#### Key Engineering Highlights
-
-- **Backend Architecture:** Organized business logic using Service Layer, Actions, Dependency Injection, API Resources, and Events & Listeners.
-- **Database Design & Booking Reliability:** Implemented transaction-based seat booking with `lockForUpdate` to prevent conflicting reservations.
-- **Authentication & Authorization:** Implemented Laravel Sanctum, Google OAuth, Spatie Roles & Permissions (RBAC), Policies, and custom Middleware.
-- **Asynchronous Processing:** Built background workflows using Redis, Queues, Jobs, Events & Listeners, and Scheduled Commands.
-- **Third-Party Integrations:** Integrated Firebase Cloud Messaging, Google Cloud Firestore, and UltraMsg for WhatsApp OTP verification.
-
-**Tech Stack:** PHP · Laravel · MySQL · Redis · Sanctum · Spatie Permission · Firebase · Firestore · UltraMsg
-
-<p align="left">
-  <a href="https://github.com/ZuhairMahjoub/aura-events">
-    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Aura Events project" />
-  </a>
-</p>
-
----
-
-## 🧩 Other Projects
-
-- **[JavaScript Lexer](https://github.com/MohammadKarimSh/javascript-lexer-antlr4):** a JavaScript lexical analyzer built with Java and ANTLR4.
 
 ---
 
