@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-animated.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
+  <img src="./assets/banner-v2.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
 </p>
 
 <p align="center">
