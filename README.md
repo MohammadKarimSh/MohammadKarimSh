@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.png" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
+  <img src="./assets/banner-animated.svg" alt="Mohammad Karim Shashit — Junior Laravel Backend Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  🎓 B.Sc. in Informatics Engineering at Damascus University · 📍 Damascus, Syria
+  🎓 Informatics Engineering student at Damascus University · 📍 Damascus, Syria
 </p>
 
 ---
@@ -83,6 +83,10 @@ A Laravel-based event management platform developed as part of a six-person cros
 |:---:|:---:|:---:|:---:|:---:|
 | **137** | **43** | **46** | **32** | **22** |
 
+<p align="center">
+  <img src="./assets/request-flow.svg" alt="Request flow: Sanctum, controller, service, MySQL" width="100%" />
+</p>
+
 #### Key Engineering Highlights
 
 - **Backend Architecture:** Organized business logic using Service Layer, Actions, Dependency Injection, API Resources, and Events & Listeners.
@@ -98,6 +102,12 @@ A Laravel-based event management platform developed as part of a six-person cros
     <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Aura Events project" />
   </a>
 </p>
+
+---
+
+## 🧩 Other Projects
+
+- **[JavaScript Lexer](https://github.com/MohammadKarimSh/javascript-lexer-antlr4):** a JavaScript lexical analyzer built with Java and ANTLR4.
 
 ---
 

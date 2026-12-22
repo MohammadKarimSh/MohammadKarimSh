@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Mohammad Karim Shashit, Junior Laravel Backend Developer">
+<style>
+.n{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:46px;font-weight:700;fill:#f5f3ff}.r{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:25px;font-weight:600;fill:#a99cff}
+.c{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:17px;fill:#c9c2f5}.k{fill:#8b7bff}.ok{fill:#5ee6a8}
+.l{opacity:1;animation:in 9s infinite}.l2{animation-delay:.8s}.l3{animation-delay:1.6s}
+.cur{animation:bl 1s steps(1) infinite}.glow{animation:fl 9s ease-in-out infinite alternate}
+@keyframes in{0%{opacity:0;transform:translateX(-10px)}6%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes bl{50%{opacity:0}}@keyframes fl{to{transform:translate(-160px,40px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6d3df5" stop-opacity=".55"/><stop offset="1" stop-color="#6d3df5" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="16" fill="#0a0926"/>
+<circle class="glow" cx="1080" cy="60" r="300" fill="url(#g)"/>
+<text class="n" x="60" y="128">Mohammad Karim Shashit</text>
+<text class="r" x="60" y="172">Junior Laravel Backend Developer</text>
+<text class="c" x="60" y="216">Informatics Engineering student, Damascus University</text>
+<rect x="680" y="55" width="460" height="190" rx="12" fill="#12103a" stroke="#3b2f8f"/>
+<g class="c"><g class="l"><text x="706" y="100"><tspan class="k">POST</tspan> /api/developers/karim</text></g>
+<g class="l l2"><text x="706" y="140">build → learn → improve</text></g>
+<g class="l l3"><text x="706" y="180" class="ok">201 Created</text></g></g>
+<rect class="cur" x="706" y="200" width="10" height="20" fill="#a99cff"/>
+</svg>
