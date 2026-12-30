@@ -9,9 +9,10 @@
   <a href="mailto:mohammadkarimshashit36@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="./assets/Mohammad_Karim_Shashit_CV.pdf">
+    <img src="https://img.shields.io/badge/Download_CV-PDF-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV as PDF" />
+  </a>
 </p>
-
-<h2 align="center">Junior Laravel Backend Developer</h2>
 
 <p align="center">
   I build backend applications with PHP and Laravel, focusing on clean architecture,
